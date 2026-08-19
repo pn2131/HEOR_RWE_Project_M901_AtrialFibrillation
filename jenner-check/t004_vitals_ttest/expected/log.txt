@@ -1,0 +1,96 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA vitalanalysis
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote vitalanalysis (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA vital1
+
+
+NOTE: Read 10 rows from vitalanalysis.
+NOTE: Wrote vital1 (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: TTESTS -> ttest
+NOTE: ODS OUTPUT: STATISTICS -> summarys
+NOTE: PROC TTEST data=vital1
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: DATA statistics
+
+
+NOTE: Read 4 rows from summarys.
+NOTE: Wrote statistics (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=statistics
+
+NOTE: Created 3 rows.
+NOTE: Output written to /tmp/work/r_38475ba0c6e947d7abd31c32d4deb266/work/3b336c01-5ff4-4e9a-80f4-0edee9777ba3/stat_transpose.avro.
+NOTE: DATA stat2
+
+WARNING: The variable 1 in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable 2 in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 3 rows from stat_transpose.
+NOTE: Wrote stat2 (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=stat2
+
+NOTE: Read 3 rows from stat2.
+NOTE: Wrote stat2 (3 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA test
+
+
+NOTE: Read 1 rows from ttest.
+NOTE: Wrote test (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=test
+
+NOTE: Created 1 rows.
+NOTE: Output written to /tmp/work/r_38475ba0c6e947d7abd31c32d4deb266/work/3b336c01-5ff4-4e9a-80f4-0edee9777ba3/test1.avro.
+NOTE: DATA test2
+
+
+NOTE: Read 1 rows from test1.
+NOTE: Wrote test2 (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=stat2
+
+NOTE: Read 3 rows from stat2.
+NOTE: Wrote stat2 (3 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: Stream 1 processed 1 rows, max BY-group size: 0 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 0 (O(1) memory verified)
+NOTE: DATA heart
+
+
+NOTE: Read 3 rows from stat2.
+NOTE: Read 1 rows from test2.
+NOTE: Wrote heart (4 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=heart
+
+NOTE: Read 4 rows from heart.
+NOTE: Wrote heart (4 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=heart
+
+NOTE: PROC PRINT completed: 4 observations printed, 10 variables

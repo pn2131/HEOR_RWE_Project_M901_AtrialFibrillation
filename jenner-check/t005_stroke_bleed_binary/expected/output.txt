@@ -1,0 +1,75 @@
+                                                   The FREQ Procedure
+
+------------------------------------------------------ cohort1n=1 ------------------------------------------------------
+
+stroke1    Frequency    Percent
+--------------------------------
+1                  1     20.00
+2                  4     80.00
+
+Binomial Proportion for 1
+
+Proportion                           0.2000
+ASE                                  0.1789
+Test of H0: Proportion = 0.50        0.1797
+95% Exact Conf Limits        0.0051 0.7164
+
+------------------------------------------------------ cohort1n=2 ------------------------------------------------------
+
+stroke1    Frequency    Percent
+--------------------------------
+1                  3     42.86
+2                  4     57.14
+
+Binomial Proportion for 1
+
+Proportion                           0.4286
+ASE                                  0.1870
+Test of H0: Proportion = 0.50        0.7055
+95% Exact Conf Limits        0.0990 0.8159
+                                                   The FREQ Procedure
+
+Table of cohort1n by stroke1
+
+Frequency
+Percent
+
+cohort1n |         1 |         2 |      Total
+---------+-----------+-----------+-----------
+1        |         1 |         4 |          5
+         |      8.33 |     33.33 |      41.67
+---------+-----------+-----------+-----------
+2        |         3 |         4 |          7
+         |     25.00 |     33.33 |      58.33
+---------+-----------+-----------+-----------
+Total    |         4 |         8 |         12
+
+Statistics for Table of cohort1n by stroke1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.6857       0.4076
+Likelihood Ratio Chi-Square               1 0.7116       0.3989
+Continuity Adj. Chi-Square                1 0.0429       0.8360
+Mantel-Haenszel Chi-Square                1 0.6286       0.4279
+
+Phi Coefficient                     -0.2390
+Contingency Coefficient              0.2325
+Cramer's V                          -0.2390
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            1
+Left-sided Pr <= F                             0.4242
+Right-sided Pr >= F                            0.9293
+
+Table Probability (P)                          0.3535
+Two-sided Pr <= P                              0.5758
+
+  Obs                 var   event  arrange  _NAME_              _    NOAC  class
+-----  ------------------  ------  -------  ------  -------------  ------  -----
+    1  (95% CI)                          5  scl     ( 9.92,65.11)              2
+    2  Proportion(n/N)     Stroke        4  scl                                2
+    3  Chi-Square P Value                6                         0.4076      2

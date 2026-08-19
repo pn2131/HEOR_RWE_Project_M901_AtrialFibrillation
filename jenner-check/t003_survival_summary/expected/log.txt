@@ -1,0 +1,94 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cohort_os
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote cohort_os (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cohort_os2
+
+
+NOTE: Read 12 rows from cohort_os.
+NOTE: Wrote cohort_os2 (12 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable CODE1 =        4
+NOTE: Macro variable CODE2 =        4
+NOTE: Macro variable CODE3 =        4
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset OS1 has 3 observations and 2 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset OSCNSR has 6 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA combined_cnsr
+
+
+NOTE: Read 3 rows from os1.
+NOTE: Read 6 rows from oscnsr.
+NOTE: Wrote combined_cnsr (9 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA percent_cnsr
+
+
+NOTE: Read 9 rows from combined_cnsr.
+NOTE: Wrote percent_cnsr (9 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=percent_cnsr
+
+NOTE: Read 9 rows from percent_cnsr.
+NOTE: Wrote percent_cnsr (9 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=percent_cnsr
+
+NOTE: Created 3 rows.
+NOTE: Output written to /tmp/work/r_35f250db80ad4fba91185d0d56090258/work/a232da6b-e00d-4ad2-8bc8-60fb14a9a66a/os_transpose.avro.
+NOTE: DATA Blocks1
+
+WARNING: The variable 1 in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable 2 in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable 3 in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 3 rows from os_transpose.
+NOTE: Wrote Blocks1 (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=cohort_os2
+
+NOTE: Read 12 rows from cohort_os2.
+NOTE: Wrote cohort_os2 (12 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: ODS OUTPUT: QUARTILES -> Quartiles1
+NOTE: PROC LIFETEST data=cohort_os2
+
+NOTE: Using Python lifelines version 0.30.3
+NOTE: OUTSURV dataset 'outsurv1' written to: /tmp/work/r_35f250db80ad4fba91185d0d56090258/work/a232da6b-e00d-4ad2-8bc8-60fb14a9a66a/outsurv1.avro
+NOTE: ODS OUTPUT: Quartiles written to 'Quartiles1'.
+NOTE: ODS plot written: survival_strata.spec.json
+NOTE: PROC LIFETEST completed.
+NOTE: DATA CI
+
+
+NOTE: Read 3 rows from Quartiles1.
+NOTE: Wrote CI (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Blocks1
+
+NOTE: PROC PRINT completed: 3 observations printed, 6 variables
+NOTE: PROC PRINT data=CI
+
+NOTE: PROC PRINT completed: 3 observations printed, 5 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_vitals_ttest",
+  "source_file": "Scripts/Vital_Sign_Analysis_Dataset",
+  "source_blob_sha": "a7a26de6bf6695bd8d00c5597624c758fe0d0963",
+  "source_commit": "0f1041183978da737d0d0a3482c7485fc87e453d",
+  "notes": "The repo's %vitals macro: PROC TTEST comparing change-from-baseline (chg) between cohort1n groups for one LOINC vital-sign code, plus the stat-formatting/PROC TRANSPOSE chain that builds the mean(SE)/CI/min-max/p-value rows. Real b1.vitalanalysis (restricted claims/EHR extract, not shipped in repo) replaced with 10 rows of fully fabricated synthetic patients. One adaptation: the macro call site's WHERE clause compares loinc to the unquoted macro parameter (where loinc=&loinc;), which for a value like 8867-4 is char-to-numeric subtraction (8867-4) rather than a string match -- a pre-existing bug in the original script unrelated to Jenner; quoted the comparison (where loinc=\"&loinc\";) so the macro's real TTEST/TRANSPOSE logic is exercised against matching rows."
+}

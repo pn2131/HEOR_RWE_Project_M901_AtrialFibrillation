@@ -1,0 +1,104 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA medication_raw
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote medication_raw (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cohortdata
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote cohortdata (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table medication_category created.
+NOTE: PROC SQL statement used.
+NOTE: DATA category1
+
+
+NOTE: Read 10 rows from medication_category.
+NOTE: Wrote category1 (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table treatment_pattern created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=treatment_pattern
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
+NOTE: DATA trt1
+
+
+NOTE: Read 10 rows from treatment_pattern.
+NOTE: Wrote trt1 (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA trt2
+
+
+NOTE: Read 10 rows from trt1.
+NOTE: Wrote trt2 (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable CODE1 = 4
+NOTE: Macro variable CODE2 = 3
+NOTE: Macro variable CODE3 = 3
+NOTE: Macro variable CODE4 = 10
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset cohortpre_raw has 4 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA cohortpre
+
+
+NOTE: Read 4 rows from cohortpre_raw.
+NOTE: Wrote cohortpre (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset cohortcat_raw has 4 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA cohortcat
+
+
+NOTE: Read 4 rows from cohortcat_raw.
+NOTE: Wrote cohortcat (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA trt3
+
+
+NOTE: Read 4 rows from cohortcat.
+NOTE: Read 4 rows from cohortpre.
+NOTE: Wrote trt3 (8 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=trt3
+
+NOTE: Read 8 rows from trt3.
+NOTE: Wrote trt3 (8 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=trt3
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/r_3a58fe11f30945ccbeb121b3eb801ee5/work/35c30b91-c328-4047-96e7-5f035c70eb9a/trt4.avro.
+NOTE: PROC PRINT data=trt4
+
+NOTE: PROC PRINT completed: 2 observations printed, 8 variables

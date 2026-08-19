@@ -1,0 +1,27 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref ALLERGY assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref allergy (/tmp/work/r_9d0375840d1540eaa48ebce4b9ed8a58/work/eb02cfd7-b861-4841-a514-9b4c9deb3781/jenner_temp_ALLERGY_d7c603ab392146fc8c94c065c2c974ee.tmp)
+NOTE: DATA _null_ completed. Output written to fileref allergy (/tmp/work/r_9d0375840d1540eaa48ebce4b9ed8a58/work/eb02cfd7-b861-4841-a514-9b4c9deb3781/jenner_temp_ALLERGY_d7c603ab392146fc8c94c065c2c974ee.tmp)
+NOTE: Library HEOR_A uses 1 concatenated paths.
+NOTE: PROC IMPORT datafile=allergy out=allergy_import
+
+NOTE: Imported 8 rows from allergy.
+NOTE: PROC CONTENTS data=allergy_import
+
+NOTE: PROC CONTENTS completed: 8 observations, 4 variables
+NOTE: DATA HEOR_A.allergyChar
+
+
+NOTE: Read 8 rows from work.allergy_import.
+NOTE: Wrote HEOR_A.allergyChar (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=HEOR_A.allergyChar
+
+NOTE: PROC CONTENTS completed: 8 observations, 4 variables
+NOTE: PROC PRINT data=HEOR_A.allergyChar
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables

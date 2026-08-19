@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T11:20:00Z",
+  "_captured_run_id": "r_9d0375840d1540eaa48ebce4b9ed8a58",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC IMPORT datafile=allergy out=allergy_import",
+    "NOTE: DATA HEOR_A.allergyChar",
+    "NOTE: PROC PRINT completed: 8 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

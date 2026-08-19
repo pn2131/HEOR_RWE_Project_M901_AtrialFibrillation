@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_survival_summary",
+  "source_file": "Task_C/Overall Survival Summary",
+  "source_blob_sha": "de7c84f23d35985076dc7e0733e8eb0696fcc670",
+  "source_commit": "0f1041183978da737d0d0a3482c7485fc87e453d",
+  "notes": "Overall survival summary: censoring-count table via PROC FREQ + PROC TRANSPOSE, and PROC LIFETEST (product-limit survival estimates, quartiles, log-rank/Wilcoxon tests) by cohort stratum. Real b1.os (restricted claims/EHR extract, not shipped in repo) replaced with 12 rows of fully fabricated synthetic patients with AVAL/cnsr survival-time fields; ODS PDF/PROC REPORT title block removed since no PDF destination is available in the sandbox."
+}

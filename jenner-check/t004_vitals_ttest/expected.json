@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T10:55:00Z",
+  "_captured_run_id": "r_38475ba0c6e947d7abd31c32d4deb266",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: DATA vitalanalysis",
+    "NOTE: PROC TTEST data=vital1",
+    "NOTE: PROC TRANSPOSE data=statistics",
+    "NOTE: PROC PRINT completed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["The variable 1 in the DROP, KEEP, or RENAME list has never been referenced.", "The variable 2 in the DROP, KEEP, or RENAME list has never been referenced."]}
+}

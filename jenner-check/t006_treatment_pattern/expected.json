@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T11:30:00Z",
+  "_captured_run_id": "r_3a58fe11f30945ccbeb121b3eb801ee5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA medication_raw",
+    "NOTE: Table treatment_pattern created.",
+    "NOTE: DATA trt3",
+    "NOTE: PROC TRANSPOSE data=trt3",
+    "NOTE: PROC PRINT completed: 2 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

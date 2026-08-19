@@ -1,0 +1,179 @@
+                                                   The FREQ Procedure
+
+ode    Frequency
+-----------------
+1              4
+2              4
+3              4
+                                                   The FREQ Procedure
+
+Table of ode by cnsr
+
+Frequency
+
+ode |         0 |         1 |      Total
+----+-----------+-----------+-----------
+1   |         2 |         2 |          4
+----+-----------+-----------+-----------
+2   |         2 |         2 |          4
+----+-----------+-----------+-----------
+3   |         2 |         2 |          4
+----+-----------+-----------+-----------
+Total |         6 |         6 |         12
+
+The LIFETEST Procedure
+
+
+Confidence Interval Information
+
+                          
+----------------  --------
+Confidence Type   LOG     
+Confidence Level  95%     
+
+Stratum 1: ode = 1.0
+
+
+                             Product-Limit Survival Estimates                              
+
+    AVAL            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            4
+  2.1000              0.7500    0.2500                   0.2165              1            3
+  4.2000              0.5000    0.5000                   0.2500              2            2
+  8.7000  *                                                                  2            1
+ 10.2000  *                                                                  2            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG             2.100            .
+         50               .  LOGLOG             2.100            .
+         25           3.150  LOGLOG             2.100            .
+
+    Mean  Standard Error
+--------  --------------
+   3.675           0.643
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+Stratum 2: ode = 2.0
+
+
+                             Product-Limit Survival Estimates                              
+
+    AVAL            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            4
+  3.3000              0.7500    0.2500                   0.2165              1            3
+  4.4000              0.5000    0.5000                   0.2500              2            2
+  6.5000  *                                                                  2            1
+  9.9000  *                                                                  2            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG             3.300            .
+         50               .  LOGLOG             3.300            .
+         25           3.850  LOGLOG             3.300            .
+
+    Mean  Standard Error
+--------  --------------
+   4.125           0.337
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+Stratum 3: ode = 3.0
+
+
+                             Product-Limit Survival Estimates                              
+
+    AVAL            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            4
+  1.8000              0.7500    0.2500                   0.2165              1            3
+  5.4000              0.5000    0.5000                   0.2500              2            2
+  6.6000  *                                                                  2            1
+  7.1000  *                                                                  2            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG             1.800            .
+         50               .  LOGLOG             1.800            .
+         25           3.600  LOGLOG             1.800            .
+
+    Mean  Standard Error
+--------  --------------
+   4.500           1.102
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+     Summary of the Number of Censored and Uncensored Values      
+
+ Stratum  ode          Total    Failed  Censored  Percent Censored
+--------  --------  --------  --------  --------  ----------------
+       1  1.0              4         2         2             50.00
+       2  2.0              4         2         2             50.00
+       3  3.0              4         2         2             50.00
+   Total                  12         6         6             50.00
+
+      Rank Statistics       
+
+ode       Log-Rank  Wilcoxon
+--------  --------  --------
+1.0         0.1340    2.0000
+2.0        -0.0910   -2.0000
+3.0        -0.0430    0.0000
+
+Covariance Matrix for the Log-Rank Statistics
+
+ode            1.0       2.0       3.0
+--------  --------  --------  --------
+1.0         1.2774   -0.6498   -0.6276
+2.0        -0.6498    1.3543   -0.7045
+3.0        -0.6276   -0.7045    1.3321
+
+Covariance Matrix for the Wilcoxon Statistics
+
+ode            1.0       2.0       3.0
+--------  --------  --------  --------
+1.0       121.0000  -63.0000  -58.0000
+2.0       -63.0000  127.0000  -64.0000
+3.0       -58.0000  -64.0000  122.0000
+
+          Test of Equality over Strata          
+
+Test       Chi-Square        DF  Pr > Chi-Square
+---------  ----------  --------  ---------------
+Log-Rank       0.0146         2           0.9927
+Wilcoxon       0.0428         2           0.9788
+-2Log(LR)      0.0376         2           0.9814
+
+
+  Obs                                                  Var  arrange            _1            _2            _3  class
+-----  ---------------------------------------------------  -------  ------------  ------------  ------------  -----
+    1  Number of subjects                                         1             4             4             4      1
+    2  ^_^_^_^_^_^_Number of subjects with an events (%)          2    2(   .%)      2(   .%)      2(   .%)        1
+    3  ^_^_^_^_^_^_Number of subjects without an events(%)        3    2(   .%)      2(   .%)      2(   .%)        1
+
+  Obs             ci  Percent  Estimate  LowerLimit  UpperLimit
+-----  -------------  -------  --------  ----------  ----------
+    1  (    .,    .)       75       4.2           .           .
+    2  (    .,    .)       50       4.2           .           .
+    3  (    .,    .)       25         .           .           .

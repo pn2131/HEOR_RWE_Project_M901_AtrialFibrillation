@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cohort_assignment",
+  "source_file": "Scripts/Cohort_dataset.sas",
+  "source_blob_sha": "8fb47b3b7e60513002c840eb5d1460a971b1f7e4",
+  "source_commit": "0f1041183978da737d0d0a3482c7485fc87e453d",
+  "notes": "Medication-based cohort assignment (NOAC/Warfarin/Aspirin via NDC code or drug name) plus two of the repo's ICD-10-based comorbidity flags (stroke, bleed). Real b1.medication / b1.condition (restricted claims/EHR extracts, not shipped in repo) replaced with 10-11 rows of fully fabricated synthetic patients matching the columns the script reads. One adaptation: the original WHERE clause uses the non-standard mnemonic `not=` (Cohort not= ''), which is not a documented SAS 9.4 comparison operator (verified against the SAS 9.4 Language Reference comparison-operator table -- NOT is a logical prefix operator, not a not-equal spelling; the four valid spellings are ^=, ¬=, ~=, NE) and fails to parse under Jenner for the same documented reason it would trip a strict SAS parser; changed to the documented `ne` mnemonic so the real cohort/comorbidity classification logic below it runs."
+}
