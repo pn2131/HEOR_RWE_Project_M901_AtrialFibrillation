@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_demo_baseline_summary",
+  "source_file": "Task_C/Demographic & Baseline Characteristics SummaryS",
+  "source_blob_sha": "10544539448fc376749f7ffafd6a8cac89268180",
+  "source_commit": "0f1041183978da737d0d0a3482c7485fc87e453d",
+  "notes": "Demographic/baseline characteristics summary: cohort classification (NOAC/Warfarin/Aspirin/Total), CHA2DS2 banding, and the %percent/%convert macros producing n(%) strings via PROC FREQ + PROC TRANSPOSE. Real b1.cohortdata (restricted claims/EHR extract, not shipped in repo) replaced with 20 rows of fully fabricated synthetic patients; ODS PDF output and file-path title block removed since no PDF destination is available in the sandbox."
+}

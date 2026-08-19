@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_treatment_pattern",
+  "source_file": "Scripts/Treatment_pattern_Dataset.sas + Task_C/Drug Treatment Pattern Summary.sas",
+  "source_blob_sha": "9639d7568823e7806c102ce4bb72ea53c41b08f8",
+  "source_commit": "0f1041183978da737d0d0a3482c7485fc87e453d",
+  "notes": "Medication-category classification (nsaid/antiplt/PPI/h2/antiarrythmic/Digoxin/Statins) and the PROC SQL treatment_pattern build, followed by the drug-treatment-pattern summary table (bucketing counts, PROC FREQ, PROC TRANSPOSE, percent formatting). Real b1.medication / b1.cohortdata / b1.treatment_pattern (restricted claims/EHR extracts, not shipped in repo) replaced with 10 rows of fully fabricated synthetic patients. One workaround applied: combining two PROC FREQ OUT= datasets via SET with one side's grouping column renamed to match the other triggers a Jenner engine bug ('Variable cat has been defined as both character and numeric' on two variables that are both character) -- routed each PROC FREQ output through a small intermediate copy step (LENGTH-declared) before the combining SET so the summary-table logic runs and produces the same combined output the repo's script intends; filed as a Jenner bug upstream (see jenner-language regression test), not attributable to the repo's own code."
+}

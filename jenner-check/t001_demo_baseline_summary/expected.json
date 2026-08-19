@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-19T10:45:00Z",
+  "_captured_run_id": "r_923d1995c98d4432996fbb29bdbd806f",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: DATA cohortdata",
+    "NOTE: DATA cohort_code",
+    "NOTE: PROC SQL",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC TRANSPOSE data=gender",
+    "NOTE: PROC PRINT completed: 2 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["The variable _LABEL_ in the DROP, KEEP, or RENAME list has never been referenced.", "The variable _LABEL_ in the DROP, KEEP, or RENAME list has never been referenced."]}
+}

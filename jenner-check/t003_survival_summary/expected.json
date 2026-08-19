@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-19T10:50:00Z",
+  "_captured_run_id": "r_35f250db80ad4fba91185d0d56090258",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: DATA cohort_os",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC LIFETEST data=cohort_os2",
+    "NOTE: PROC LIFETEST completed.",
+    "NOTE: PROC PRINT completed: 3 observations printed, 6 variables",
+    "NOTE: PROC PRINT completed: 3 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["The variable 1 in the DROP, KEEP, or RENAME list has never been referenced.", "The variable 2 in the DROP, KEEP, or RENAME list has never been referenced.", "The variable 3 in the DROP, KEEP, or RENAME list has never been referenced."]}
+}

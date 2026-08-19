@@ -1,0 +1,20 @@
+
+  Obs    cohort  patient_id  medication_name  request_date_c        ndc  request_date  CohortN
+-----  --------  ----------  ---------------  --------------  ---------  ------------  -------
+    1  Aspirin   P0005       Aspirin          11/30/2019        2802100    11/30/2019        3
+    2  Aspirin   P0009       Aspirin          05/05/2020        2802100    05/05/2020        3
+    3  NOAC      P0001       Apixaban         01/15/2018        3089421    01/15/2018        1
+    4  NOAC      P0002       Dabigatran       03/22/2019        5970108    03/22/2019        1
+    5  NOAC      P0003       Rivaroxaban      06/10/2020       50458577    06/10/2020        1
+    6  NOAC      P0006       Apixaban         07/17/2020        3089421    07/17/2020        1
+    7  NOAC      P0010       Apixaban         12/12/2019      636297747    12/12/2019        1
+    8  Warfarin  P0004       Warfarin         02/05/2018       31722327    02/05/2018        2
+    9  Warfarin  P0008       Warfarin         09/09/2018       31722327    09/09/2018        2
+
+  Obs  patient_id  code  condition_date_c  condition_date  strok1  strok2  stroke
+-----  ----------  ----  ----------------  --------------  ------  ------  ------
+    1  P0010       I63   01/01/2019            01/01/2019  I63     I63          1
+
+  Obs  patient_id  code  condition_date_c  condition_date  substr3  substr4  Substr5  bleed
+-----  ----------  ----  ----------------  --------------  -------  -------  -------  -----
+    1  P0011       I60X  09/09/2020            09/09/2020  I60      I60X     I60X         1

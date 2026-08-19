@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-19T11:05:00Z",
+  "_captured_run_id": "r_ef00c812605049c18b0fdae87536ad4a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA medication_raw",
+    "NOTE: DATA medication1",
+    "NOTE: PROC SORT data=medication1",
+    "NOTE: DATA stroke",
+    "NOTE: DATA bleed",
+    "NOTE: PROC PRINT completed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

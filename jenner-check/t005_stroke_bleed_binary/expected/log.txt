@@ -1,0 +1,117 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cohortdata
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote cohortdata (12 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA stroke bleed
+
+NOTE: Multi-output DATA step splits stream into: stroke bleed
+
+NOTE: Read 12 rows from cohortdata.
+NOTE: Wrote stroke (12 rows, 7 columns).
+NOTE: Wrote bleed (12 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=bleed
+
+NOTE: Read 12 rows from bleed.
+NOTE: Wrote bleedsort (12 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=stroke
+
+NOTE: Read 12 rows from stroke.
+NOTE: Wrote strokesort (12 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable CODE1 =        5
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable CODE2 =        7
+NOTE: PROC SQL statement used.
+5        7
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: ODS OUTPUT: ONEWAYFREQS -> strokeonefreq
+NOTE: ODS OUTPUT: BINOMIALCLS -> CLs
+NOTE: PROC FREQ
+NOTE: Output dataset strokeBlock1 has 4 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA stroke_freq
+
+WARNING: The variable COHORT1N in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 2 rows from work.strokeonefreq.
+NOTE: Wrote stroke_freq (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA stroke_ci
+
+WARNING: The variable COHORT1N in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 1 rows from work.CLs.
+NOTE: Wrote stroke_ci (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: CHISQ -> Chisqs
+NOTE: PROC FREQ
+NOTE: Output dataset strokeblock2 has 4 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA stroke_Chisq
+
+
+NOTE: Read 7 rows from Chisqs.
+NOTE: Wrote stroke_Chisq (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA stroke_freq_ci
+
+
+NOTE: Read 1 rows from stroke_freq.
+NOTE: Read 1 rows from stroke_ci.
+NOTE: Wrote stroke_freq_ci (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=stroke_freq_ci
+
+NOTE: Read 2 rows from stroke_freq_ci.
+NOTE: Wrote stroke_freq_ci (2 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=stroke_freq_ci
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/r_a94da8a776da4cb8bdd90af404228570/work/eb3c93a7-ea02-4cac-94e4-4b4c1ae16892/stroke_transpose.avro.
+NOTE: DATA merged_stroke
+
+WARNING: The variable 1 in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable 2 in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 2 rows from stroke_transpose.
+NOTE: Wrote merged_stroke (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA combined_stroke
+
+
+NOTE: Read 2 rows from merged_stroke.
+NOTE: Read 1 rows from stroke_Chisq.
+NOTE: Wrote combined_stroke (3 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=combined_stroke
+
+NOTE: PROC PRINT completed: 3 observations printed, 7 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_stroke_bleed_binary",
+  "source_file": "Task_C/Summary of Stroke and Bleeding occurance - Binar analysis",
+  "source_blob_sha": "5fe73b7b42076e164ef5e070c2315dde542d896b",
+  "source_commit": "0f1041183978da737d0d0a3482c7485fc87e453d",
+  "notes": "Binary-outcome summary for stroke: PROC FREQ BINOMIAL(EXACT) for proportion/CI by cohort, plus chi-square/Fisher's exact test comparing cohorts, and the ODS OUTPUT + PROC TRANSPOSE chain that assembles the final NOAC vs Aspirin+Warfarin comparison row. Real b1.cohortdata (restricted claims/EHR extract, not shipped in repo) replaced with 12 rows of fully fabricated synthetic patients with stroke/bleed comorbidity flags; the bleed half of the original script was trimmed to keep the bundle focused on one outcome, all statements kept verbatim from the source."
+}

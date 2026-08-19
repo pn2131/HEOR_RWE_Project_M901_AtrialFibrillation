@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_data_import",
+  "source_file": "Scripts/01_data_import.sas",
+  "source_blob_sha": "dc1d352ea36d8abaae76a7b6d8a0e34a28f1a1c9",
+  "source_commit": "0f1041183978da737d0d0a3482c7485fc87e453d",
+  "notes": "Task A data-import pipeline: PROC IMPORT of one source CSV (allergy), followed by the repo's own rename-to-Char/PUT-format recode that converts numeric ID columns to comma-formatted character IDs, with PROC CONTENTS before/after. Real /home/u62744457/HEOR_DATA/Task A/allergy.csv (restricted claims/EHR extract, not shipped in repo) replaced with 8 rows of fully fabricated synthetic patient/encounter/allergy records written inline via a temp fileref; PROC COMPARE-against-QA-copy and XPT export steps (which depend on a second restricted dataset) omitted, all import/recode statements kept verbatim from the source."
+}

@@ -1,0 +1,49 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: allergy_import
+Observations:  8
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable      Type    Len  Format  Label
+---  ------------  ----  -----  ------  -----
+  1  allergy_type  Char     10          
+  2  encounter_id   Num      8          
+  3  patient_id     Num      8          
+  4  severity      Char      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: HEOR_A.allergyChar
+Observations:  8
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable      Type    Len  Format    Label
+---  ------------  ----  -----  --------  -----
+  1  allergy_type  Char     10            
+  2  encounter_id  Char     12  COMMA12.  
+  3  patient_id    Char     12  COMMA12.  
+  4  severity      Char      8            
+
+-------------------------------------------------------------------------------
+
+
+  Obs  allergy_type  severity    patient_id  encounter_id
+-----  ------------  --------  ------------  ------------
+    1  Penicillin    Moderate        10,001        50,001
+    2  Peanuts       Severe          10,002        50,002
+    3  Latex         Mild            10,003        50,003
+    4  Penicillin    Severe          10,004        50,004
+    5  Shellfish     Moderate        10,005        50,005
+    6  Pollen        Mild            10,006        50,006
+    7  Peanuts       Moderate        10,007        50,007
+    8  Latex         Severe          10,008        50,008

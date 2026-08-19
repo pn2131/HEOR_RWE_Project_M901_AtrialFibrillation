@@ -1,0 +1,122 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cohortdata
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote cohortdata (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA reorganize
+
+
+NOTE: Read 20 rows from cohortdata.
+NOTE: Wrote reorganize (20 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA total
+
+
+NOTE: Read 20 rows from reorganize.
+NOTE: Wrote total (40 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cohort_code
+
+
+NOTE: Read 40 rows from total.
+NOTE: Wrote cohort_code (40 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable CODE1 = 5
+NOTE: Macro variable CODE2 = 5
+NOTE: Macro variable CODE3 = 10
+NOTE: Macro variable CODE4 = 20
+NOTE: PROC SQL statement used.
+5 5 10 20
+NOTE: PROC FREQ
+NOTE: Output dataset sex has 8 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA gender
+
+
+NOTE: Read 8 rows from sex.
+NOTE: Wrote gender (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=gender
+
+NOTE: Read 8 rows from gender.
+NOTE: Wrote gender (8 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=gender
+
+NOTE: Created 2 rows.
+NOTE: Output written to /tmp/work/r_923d1995c98d4432996fbb29bdbd806f/work/7c4a9c44-0047-4e07-894e-b47b09ed5231/gender1.avro.
+NOTE: DATA Genderr
+
+WARNING: The variable _LABEL_ in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 2 rows from gender1.
+NOTE: Wrote Genderr (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset cha2 has 13 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: DATA cha3
+
+
+NOTE: Read 13 rows from cha2.
+NOTE: Wrote cha3 (13 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=cha3
+
+NOTE: Read 13 rows from cha3.
+NOTE: Wrote cha3 (13 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=cha3
+
+NOTE: Created 4 rows.
+NOTE: Output written to /tmp/work/r_923d1995c98d4432996fbb29bdbd806f/work/7c4a9c44-0047-4e07-894e-b47b09ed5231/cha4.avro.
+NOTE: DATA CHA5
+
+WARNING: The variable _LABEL_ in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 4 rows from cha4.
+NOTE: Wrote CHA5 (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Gender2
+
+
+NOTE: Read 2 rows from genderr.
+NOTE: Wrote Gender2 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hadSCORE
+
+
+NOTE: Read 4 rows from CHA5.
+NOTE: Wrote hadSCORE (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Gender2
+
+NOTE: PROC PRINT completed: 2 observations printed, 6 variables
+NOTE: PROC PRINT data=hadSCORE
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables
